@@ -1,0 +1,12 @@
+{
+  "name": "website-traffic-monitor",
+  "version": "1.0.0",
+  "description": "Simple website with terminal logging for visitor tracking",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
